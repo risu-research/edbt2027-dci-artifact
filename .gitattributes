@@ -1,0 +1,2 @@
+# Keep the archived revision byte-for-byte, including CSV line endings.
+/revision/** -text

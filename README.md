@@ -1,5 +1,11 @@
 # EDBT 2027 artifact: Unequal Downstream Consequences of Entity-Matching Errors in Data Fusion
 
+## Revised artifact
+
+The [revision artifact](revision/) contains the revised experiments and verification tools. The current version restores the original CSV line endings so the checksum manifest matches the files. The experimental data and numerical results are unchanged.
+
+## Original submission artifact
+
 This repository accompanies the EDBT 2027 Experiments & Analysis submission **“Unequal Downstream Consequences of Entity-Matching Errors in Data Fusion.”** It provides the retained checkpoints behind the reported numerical results and a small verifier that recomputes the manuscript-level summaries from those checkpoints.
 
 The artifact is intentionally narrow. It includes the material needed to audit the reported results without redistributing MaDI-Bench, and it keeps the original analysis stages separate instead of collapsing them into one post hoc file.

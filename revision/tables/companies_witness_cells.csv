@@ -1,0 +1,7 @@
+assignment,position,attribute,before,after
+min,1,city,0,1
+min,2,city,0,1
+min,3,city,1,0
+max,1,city,0,0
+max,2,city,0,0
+max,3,city,1,0
